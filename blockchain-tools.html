@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blockchain Tools — Gas, Validation & Glossary | CoinRadar</title>
+  <meta name="description" content="Wallet address validation, transaction hash validation, gas fee info, explorer links and blockchain glossary.">
+  <link rel="canonical" href="https://cryptopulse.example/blockchain-tools.html">
+  <meta property="og:title" content="Blockchain Tools | CoinRadar">
+  <link rel="icon" type="image/jpeg" href="assets/coinradar-logo.jpg">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="site-header"></header>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation"></nav>
+
+  <main id="main" class="container">
+    <h1 class="page-title">Blockchain Tools</h1>
+    <p class="page-subtitle">Utilities that never ask for private keys, seed phrases or wallet passwords.</p>
+
+    <section class="card" aria-labelledby="addr-title">
+      <h2 id="addr-title">Wallet Address Validator</h2>
+      <form id="addr-form" class="form-grid">
+        <label class="field">
+          <span>Chain</span>
+          <select class="input" id="addr-chain">
+            <option value="ethereum">Ethereum</option>
+            <option value="bitcoin">Bitcoin</option>
+            <option value="solana">Solana</option>
+            <option value="tron">Tron</option>
+          </select>
+        </label>
+        <label class="field field--wide">
+          <span>Address</span>
+          <input class="input" id="addr-input" placeholder="0x… or bc1…">
+        </label>
+        <button class="btn btn--primary" type="submit">Validate</button>
+      </form>
+      <div id="addr-result" class="result-box" aria-live="polite"></div>
+    </section>
+
+    <section class="card" aria-labelledby="tx-title">
+      <h2 id="tx-title">Transaction Hash Validator</h2>
+      <form id="tx-form" class="form-grid">
+        <label class="field field--wide">
+          <span>Transaction hash</span>
+          <input class="input" id="tx-input" placeholder="64 hex characters">
+        </label>
+        <label class="field">
+          <span>Explorer</span>
+          <select class="input" id="tx-explorer">
+            <option value="etherscan">Etherscan</option>
+            <option value="bscscan">BscScan</option>
+            <option value="tronscan">Tronscan</option>
+          </select>
+        </label>
+        <button class="btn btn--primary" type="submit">Validate</button>
+      </form>
+      <div id="tx-result" class="result-box" aria-live="polite"></div>
+    </section>
+
+    <section class="card" aria-labelledby="gas-title">
+      <h2 id="gas-title">Gas Fee Information</h2>
+      <p>Live gas requires a wallet or RPC endpoint. Use one of the public gas oracles below:</p>
+      <ul class="link-list">
+        <li><a href="https://etherscan.io/gastracker" target="_blank" rel="noopener">Etherscan Gas Tracker</a></li>
+        <li><a href="https://bscscan.com/gastracker" target="_blank" rel="noopener">BscScan Gas Tracker</a></li>
+        <li><a href="https://polygonscan.com/gastracker" target="_blank" rel="noopener">PolygonScan Gas Tracker</a></li>
+      </ul>
+      <p class="muted">CoinRadar never asks for private keys or seed phrases. We cannot access your wallet.</p>
+    </section>
+
+    <section class="card" aria-labelledby="glossary-title">
+      <h2 id="glossary-title">Blockchain Glossary</h2>
+      <div id="glossary"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script type="module" src="js/app.js"></script>
+  <script type="module">
+    import { renderBlockchainTools } from './js/pages/blockchain-tools.js';
+    renderBlockchainTools();
+  </script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+[
+  {
+    "id": "bitcoin-basics",
+    "title": "Bitcoin Fundamentals",
+    "category": "Bitcoin",
+    "readingTime": 6,
+    "content": "Bitcoin is the first decentralized cryptocurrency, introduced in 2009 by the pseudonymous Satoshi Nakamoto. It uses proof-of-work mining to secure a public ledger and has a hard cap of 21 million coins.",
+    "quiz": [
+      { "question": "What is Bitcoin's maximum supply?", "options": ["10 million", "21 million", "Unlimited"], "correct": 1, "explanation": "The Bitcoin protocol caps total supply at 21 million coins." },
+      { "question": "What consensus mechanism does Bitcoin use?", "options": ["Proof-of-Stake", "Proof-of-Work", "Delegated Proof"], "correct": 1, "explanation": "Bitcoin uses Proof-of-Work mining." }
+    ]
+  },
+  {
+    "id": "ethereum-basics",
+    "title": "Ethereum Fundamentals",
+    "category": "Ethereum",
+    "readingTime": 7,
+    "content": "Ethereum is a programmable blockchain that supports smart contracts. It transitioned to proof-of-stake with The Merge in 2022, reducing energy use dramatically.",
+    "quiz": [
+      { "question": "What is Ethereum's native currency?", "options": ["BTC", "ETH", "SOL"], "correct": 1, "explanation": "Ether (ETH) is Ethereum's native currency." },
+      { "question": "What consensus mechanism does Ethereum use today?", "options": ["Proof-of-Work", "Proof-of-Stake", "Proof-of-Authority"], "correct": 1, "explanation": "Ethereum moved to proof-of-stake in 2022." }
+    ]
+  },
+  {
+    "id": "blockchain-basics",
+    "title": "Blockchain Technology",
+    "category": "Blockchain",
+    "readingTime": 6,
+    "content": "A blockchain is a distributed ledger secured by cryptography and consensus. Blocks contain transactions linked by cryptographic hashes, making tampering extremely difficult.",
+    "quiz": [
+      { "question": "What links blocks in a blockchain?", "options": ["Random IDs", "Cryptographic hashes", "Timestamps only"], "correct": 1, "explanation": "Each block references the hash of the previous block." }
+    ]
+  },
+  {
+    "id": "smart-contracts",
+    "title": "Smart Contracts",
+    "category": "Smart Contracts",
+    "readingTime": 6,
+    "content": "Smart contracts are self-executing programs deployed on a blockchain. They run deterministically and cannot be altered after deployment, which makes them powerful but requires careful auditing.",
+    "quiz": [
+      { "question": "What is a smart contract?", "options": ["A legal document", "Self-executing blockchain code", "A wallet type"], "correct": 1, "explanation": "Smart contracts are code that runs on-chain." }
+    ]
+  },
+  {
+    "id": "defi-basics",
+    "title": "DeFi Fundamentals",
+    "category": "DeFi",
+    "readingTime": 7,
+    "content": "Decentralized Finance (DeFi) recreates lending, trading and yield services on blockchains using smart contracts instead of intermediaries. Risks include smart contract bugs, liquidation and impermanent loss.",
+    "quiz": [
+      { "question": "What does DeFi stand for?", "options": ["Decentralized Finance", "Digital Finance", "Defined Finance"], "correct": 0, "explanation": "DeFi means Decentralized Finance." }
+    ]
+  },
+  {
+    "id": "nft-basics",
+    "title": "NFT Fundamentals",
+    "category": "NFTs",
+    "readingTime": 5,
+    "content": "NFTs are unique on-chain tokens that represent ownership of a specific item. They can represent art, collectibles, memberships or in-game assets. Value is driven by demand and provenance, not by the token standard itself.",
+    "quiz": [
+      { "question": "What makes an NFT unique?", "options": ["Its price", "Its token ID and contract", "Its wallet"], "correct": 1, "explanation": "Each NFT has a unique token ID within its contract." }
+    ]
+  },
+  {
+    "id": "wallet-security",
+    "title": "Wallet Security",
+    "category": "Security",
+    "readingTime": 6,
+    "content": "Never share your private key or seed phrase. Use hardware wallets for significant holdings, verify URLs before connecting wallets, and treat unsolicited airdrops as potential scams.",
+    "quiz": [
+      { "question": "Should you ever share your seed phrase?", "options": ["Yes, with support", "No, never", "Only with friends"], "correct": 1, "explanation": "A seed phrase grants full control of your wallet. Never share it." }
+    ]
+  },
+  {
+    "id": "trading-basics",
+    "title": "Crypto Trading Fundamentals",
+    "category": "Trading",
+    "readingTime": 7,
+    "content": "Trading involves risk management, position sizing and understanding fees. Never trade more than you can afford to lose, and always verify addresses before sending funds.",
+    "quiz": [
+      { "question": "What is position sizing?", "options": ["Choosing a coin", "Determining trade size based on risk", "Setting a price alert"], "correct": 1, "explanation": "Position sizing sets trade size from account risk and stop distance." }
+    ]
+  }
+]

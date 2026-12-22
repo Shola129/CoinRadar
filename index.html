@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CoinRadar — Crypto & Blockchain Intelligence</title>
+  <meta name="description" content="Live cryptocurrency market cap, Bitcoin dominance, trending coins, top gainers and losers, and market overview charts.">
+  <link rel="canonical" href="https://cryptopulse.example/index.html">
+  <link rel="icon" type="image/jpeg" href="assets/coinradar-logo.jpg">
+  <meta property="og:title" content="CoinRadar — Crypto & Blockchain Intelligence">
+  <meta property="og:description" content="Live crypto market data, calculators, portfolio tracking and blockchain tools.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebSite","name":"CoinRadar","url":"https://cryptopulse.example/"}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="site-header"></header>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation"></nav>
+
+  <main id="main" class="container">
+    <h1 class="page-title">Market Dashboard</h1>
+    <p class="page-subtitle">Live cryptocurrency market intelligence</p>
+
+    <div id="dashboard">
+      <div class="skeleton-loader">Loading market data…</div>
+    </div>
+
+    <div class="ad-slot ad-slot--leaderboard" data-ad-position="dashboard-bottom">
+      <span class="ad-label">Advertisement</span>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script type="module" src="js/app.js"></script>
+  <script type="module">
+    import { renderDashboard } from './js/pages/dashboard.js';
+    renderDashboard();
+  </script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "bitcoin-halving-explained",
+    "title": "Bitcoin Halving Explained",
+    "category": "Bitcoin",
+    "type": "editorial",
+    "author": "CoinRadar Editorial",
+    "publishedAt": "2024-04-15",
+    "excerpt": "What the Bitcoin halving is, why it happens and how it affects supply.",
+    "content": "The Bitcoin halving is a scheduled event that cuts the block reward paid to miners in half approximately every four years. It is written into Bitcoin's protocol to ensure a predictable, declining supply schedule and a hard cap of 21 million coins.\n\nHalvings reduce the rate of new BTC issuance. Historically, they have been followed by significant market cycles, though past performance does not guarantee future results. Investors should understand that supply changes are only one of many factors affecting price.\n\nThis article is editorial content from CoinRadar and is not financial advice."
+  },
+  {
+    "slug": "ethereum-staking-guide",
+    "title": "Ethereum Staking: A Practical Guide",
+    "category": "Ethereum",
+    "type": "guide",
+    "author": "CoinRadar Editorial",
+    "publishedAt": "2024-05-02",
+    "excerpt": "How Ethereum staking works and what to consider before participating.",
+    "content": "Ethereum uses proof-of-stake, where validators lock ETH to help secure the network and earn rewards. Staking can be done through solo validation, staking pools or liquid staking protocols.\n\nEach approach has different requirements and risks. Solo staking requires 32 ETH and technical operation. Pools lower the barrier but introduce counterparty risk. Liquid staking adds tokenized representations with their own smart contract risks.\n\nThis is editorial content, not financial advice."
+  },
+  {
+    "slug": "defi-risks-overview",
+    "title": "Understanding DeFi Risks",
+    "category": "DeFi",
+    "type": "editorial",
+    "author": "CoinRadar Editorial",
+    "publishedAt": "2024-06-10",
+    "excerpt": "Smart contract risk, liquidation risk, oracle risk and more.",
+    "content": "DeFi protocols replace intermediaries with code, which introduces new risk categories. Smart contract bugs can lead to loss of funds. Liquidation occurs when collateral value falls below required thresholds. Oracle failures can misprice assets. Governance attacks can change protocol behavior.\n\nUsers should research audits, understand collateralization, and never deposit more than they can afford to lose.\n\nThis is editorial content, not financial advice."
+  },
+  {
+    "slug": "nft-provenance-and-value",
+    "title": "NFTs: Provenance and Value",
+    "category": "NFTs",
+    "type": "editorial",
+    "author": "CoinRadar Editorial",
+    "publishedAt": "2024-07-01",
+    "excerpt": "Why NFT value depends on provenance, community and utility.",
+    "content": "NFTs are unique tokens on a blockchain. Their value is driven by demand, provenance, community and utility — not by the token standard itself. Many NFTs have illiquid markets.\n\nBuyers should verify collection contracts, check creator history and understand that floor prices can change rapidly.\n\nThis is editorial content, not financial advice."
+  },
+  {
+    "slug": "blockchain-security-practices",
+    "title": "Blockchain Security Best Practices",
+    "category": "Blockchain Security",
+    "type": "guide",
+    "author": "CoinRadar Editorial",
+    "publishedAt": "2024-07-20",
+    "excerpt": "Practical steps to protect your crypto assets.",
+    "content": "Use hardware wallets for significant holdings. Never share seed phrases. Verify URLs before connecting wallets. Treat unsolicited airdrops and DMs as potential scams. Use unique passwords and enable two-factor authentication where available.\n\nSecurity is a process, not a product. Review your setup regularly.\n\nThis is editorial content, not financial advice."
+  },
+  {
+    "slug": "market-analysis-framework",
+    "title": "A Framework for Market Analysis",
+    "category": "Market Analysis",
+    "type": "editorial",
+    "author": "CoinRadar Editorial",
+    "publishedAt": "2024-08-05",
+    "excerpt": "How to structure crypto market analysis without hype.",
+    "content": "A disciplined market analysis combines on-chain data, market structure, liquidity and macro context. Avoid relying on a single indicator. Position sizing and risk management matter more than prediction.\n\nThis article describes a general framework and is not financial advice."
+  }
+]

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learn Crypto — Education Center | CoinRadar</title>
+  <meta name="description" content="Learn Bitcoin, Ethereum, blockchain, smart contracts, DeFi, NFTs, wallet security and trading fundamentals.">
+  <link rel="canonical" href="https://cryptopulse.example/learn.html">
+  <meta property="og:title" content="Learn Crypto | CoinRadar">
+  <link rel="icon" type="image/jpeg" href="assets/coinradar-logo.jpg">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="site-header"></header>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation"></nav>
+
+  <main id="main" class="container">
+    <h1 class="page-title">Crypto Education</h1>
+    <p class="page-subtitle">Lessons and quizzes. Progress is saved locally.</p>
+    <div id="learn-progress" class="progress-bar-wrap"></div>
+    <div id="lesson-list"></div>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script type="module" src="js/app.js"></script>
+  <script type="module">
+    import { renderLearn } from './js/pages/learn.js';
+    renderLearn();
+  </script>
+</body>
+</html>

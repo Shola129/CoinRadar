@@ -1,0 +1,14 @@
+[
+  { "term": "Blockchain", "definition": "A distributed ledger that records transactions across many computers so that records cannot be altered retroactively." },
+  { "term": "Wallet", "definition": "Software or hardware that stores the cryptographic keys needed to access and manage crypto assets." },
+  { "term": "Private Key", "definition": "A secret number that allows you to control funds. Never share it with anyone." },
+  { "term": "Seed Phrase", "definition": "A human-readable backup of a wallet's private keys, usually 12–24 words. Keep it offline and secret." },
+  { "term": "Gas", "definition": "A unit of computational effort on Ethereum; gas fees compensate validators for processing transactions." },
+  { "term": "Smart Contract", "definition": "Self-executing code on a blockchain that runs when predefined conditions are met." },
+  { "term": "DeFi", "definition": "Decentralized Finance — financial services built on blockchains without traditional intermediaries." },
+  { "term": "NFT", "definition": "Non-Fungible Token — a unique digital asset recorded on a blockchain." },
+  { "term": "Stablecoin", "definition": "A cryptocurrency designed to maintain a stable value, usually pegged to a fiat currency." },
+  { "term": "Hash", "definition": "A fixed-length fingerprint of data produced by a cryptographic function." },
+  { "term": "Consensus", "definition": "The mechanism by which a blockchain network agrees on the valid state of the ledger." },
+  { "term": "Mining", "definition": "The process of validating transactions and adding blocks to a proof-of-work blockchain." }
+]
