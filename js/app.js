@@ -13,7 +13,6 @@ function initHeader() {
   const header = document.getElementById('site-header');
   if (!header) return;
   const current = location.pathname.split('/').pop() || 'index.html';
-
   header.innerHTML = `
     <div class="header-inner">
       <a class="brand" href="index.html">
@@ -53,8 +52,38 @@ function initFooter() {
   if (!footer) return;
   footer.innerHTML = `
     <div class="footer-inner">
-      <p>© ${new Date().getFullYear()} CoinRadar. Market data via CoinGecko. Not financial advice.</p>
-      <p><a href="blockchain-tools.html">Tools</a> · <a href="learn.html">Learn</a> · <a href="calculators.html">Calculators</a></p>
+      <div class="footer-grid">
+        <section class="footer-brand" aria-label="About CoinRadar">
+          <a class="brand footer-brand-link" href="index.html">
+            <img src="assets/coinradar-logo.jpg" alt="" width="32" height="32">
+            <span class="brand-name">Coin<span>Radar</span></span>
+          </a>
+          <p>Crypto market intelligence, calculators and blockchain tools in one focused platform.</p>
+        </section>
+        <nav class="footer-column" aria-label="Product">
+          <h2>Product</h2>
+          <a href="coins.html">Explorer</a>
+          <a href="portfolio.html">Portfolio</a>
+          <a href="calculators.html">Calculators</a>
+          <a href="blockchain-tools.html">Blockchain tools</a>
+        </nav>
+        <nav class="footer-column" aria-label="Information">
+          <h2>Information</h2>
+          <a href="learn.html">Learn</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <nav class="footer-column" aria-label="Legal">
+          <h2>Legal</h2>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Service</a>
+          <a href="disclaimer.html">Disclaimer</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© ${new Date().getFullYear()} CoinRadar. Market data via CoinGecko. Not financial advice.</p>
+        <p><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
+      </div>
     </div>
   `;
 }

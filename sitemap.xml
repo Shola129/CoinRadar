@@ -1,27 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://cryptopulse.example/index.html</loc></url>
-  <url><loc>https://cryptopulse.example/coins.html</loc></url>
-  <url><loc>https://cryptopulse.example/coin.html?id=bitcoin</loc></url>
-  <url><loc>https://cryptopulse.example/coin.html?id=ethereum</loc></url>
-  <url><loc>https://cryptopulse.example/portfolio.html</loc></url>
-  <url><loc>https://cryptopulse.example/calculators.html</loc></url>
-  <url><loc>https://cryptopulse.example/calculator.html?type=pnl</loc></url>
-  <url><loc>https://cryptopulse.example/calculator.html?type=btc-investment</loc></url>
-  <url><loc>https://cryptopulse.example/calculator.html?type=percent-change</loc></url>
-  <url><loc>https://cryptopulse.example/calculator.html?type=convert</loc></url>
-  <url><loc>https://cryptopulse.example/calculator.html?type=dca</loc></url>
-  <url><loc>https://cryptopulse.example/calculator.html?type=trading-fee</loc></url>
-  <url><loc>https://cryptopulse.example/calculator.html?type=market-cap</loc></url>
-  <url><loc>https://cryptopulse.example/calculator.html?type=break-even</loc></url>
-  <url><loc>https://cryptopulse.example/calculator.html?type=position-size</loc></url>
-  <url><loc>https://cryptopulse.example/calculator.html?type=mining</loc></url>
-  <url><loc>https://cryptopulse.example/blockchain-tools.html</loc></url>
-  <url><loc>https://cryptopulse.example/learn.html</loc></url>
-  <url><loc>https://cryptopulse.example/article.html?slug=bitcoin-halving-explained</loc></url>
-  <url><loc>https://cryptopulse.example/article.html?slug=ethereum-staking-guide</loc></url>
-  <url><loc>https://cryptopulse.example/article.html?slug=defi-risks-overview</loc></url>
-  <url><loc>https://cryptopulse.example/article.html?slug=nft-provenance-and-value</loc></url>
-  <url><loc>https://cryptopulse.example/article.html?slug=blockchain-security-practices</loc></url>
-  <url><loc>https://cryptopulse.example/article.html?slug=market-analysis-framework</loc></url>
+  <url><loc>https://cryptopulse.example/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://cryptopulse.example/coins.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://cryptopulse.example/calculators.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://cryptopulse.example/blockchain-tools.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://cryptopulse.example/learn.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://cryptopulse.example/about.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://cryptopulse.example/contact.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://cryptopulse.example/privacy.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://cryptopulse.example/terms.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://cryptopulse.example/disclaimer.html</loc><lastmod>2026-12-23</lastmod></url>
 </urlset>

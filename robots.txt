@@ -1,3 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /portfolio.html
+Disallow: /coin.html
+Disallow: /calculator.html
+Disallow: /article.html
 Sitemap: https://cryptopulse.example/sitemap.xml

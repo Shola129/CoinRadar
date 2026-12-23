@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">CoinRadar app icon</title>
+  <rect width="512" height="512" rx="112" fill="#0b0f1a"/>
+  <circle cx="256" cy="256" r="188" fill="none" stroke="#4f8cff" stroke-width="28"/>
+  <path d="M111 256c39-72 86-108 145-108 59 0 106 36 145 108-39 72-86 108-145 108-59 0-106-36-145-108Z" fill="#19b9db" fill-opacity=".16" stroke="#19b9db" stroke-width="26"/>
+  <ellipse cx="256" cy="256" rx="76" ry="58" fill="#19b9db"/>
+  <circle cx="256" cy="256" r="33" fill="#0b0f1a"/>
+  <circle cx="270" cy="238" r="10" fill="#a8f3ff"/>
+</svg>
